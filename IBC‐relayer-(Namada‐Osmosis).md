@@ -11,8 +11,8 @@
         | Port: transfer
         | State: OPEN
         | Counterparty: channel-6922
-Creation address: tnam1qr530g8phxndk425pu2kkmw2rmuu638jrgf2q055
 ```
+Creation address: tnam1qr530g8phxndk425pu2kkmw2rmuu638jrgf2q055
 ```
 # Chain: osmo-test-5
   - Client: 07-tendermint-3378
