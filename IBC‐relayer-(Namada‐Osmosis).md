@@ -23,8 +23,8 @@ Creation address: tnam1qr530g8phxndk425pu2kkmw2rmuu638jrgf2q055
         | Port: transfer
         | State: OPEN
         | Counterparty: channel-1325
-Creation address: osmo1yqy2thntlmr8tsk32fy4kynjjkq69ssdem8wqn
 ```
+Creation address: osmo1yqy2thntlmr8tsk32fy4kynjjkq69ssdem8wqn
 
 **`Test transactions:`**
 
